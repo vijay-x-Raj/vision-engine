@@ -1,0 +1,11 @@
+**/.venv/
+**/__pycache__/
+**/*.pyc
+node_modules/
+.next/
+.env
+backend/uploads/
+backend/videos/*.mp4
+backend/videos/*.mov
+backend/videos/*.mkv
+backend/videos/*.avi

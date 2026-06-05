@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --accent: #5b6bff;
+  --accent-soft: #a7b2ff;
+  --panel: #ffffff;
+  --border: #e2e8f0;
+  --ink: #f3f6fb;
+  --text: #0b1220;
+  --muted: #667085;
+}
+
+body {
+  @apply bg-ink text-highlight font-mono;
+  min-height: 100vh;
+}
+
+.surface {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 0 rgba(226, 232, 240, 0.8), 0 16px 30px rgba(15, 23, 42, 0.08);
+}
+
+
+@keyframes rise {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: rise 600ms ease-out both;
+}
+
+.reveal-delay-1 {
+  animation-delay: 120ms;
+}
+
+.reveal-delay-2 {
+  animation-delay: 220ms;
+}
+
